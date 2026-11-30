@@ -18,7 +18,7 @@ The run produced 58 downloadable videos from 60 requests. Four models completed 
 - Sora 2
 - LTX 2.5
 
-All were requested through Magic Hour's image-to-video API. Magic Hour's `default` router is excluded so every recorded row names the requested model.
+All were requested through the [Magic Hour Image-to-Video API](https://magichour.ai/api/image-to-video). Magic Hour's `default` router is excluded so every recorded row names the requested model.
 
 ## Files
 
@@ -32,6 +32,8 @@ All were requested through Magic Hour's image-to-video API. Magic Hour's `defaul
 Completion means the API returned a downloadable video. It does not mean a human reviewer accepted its quality. A scored release will add a published rubric and completed human review rather than infer quality from job status.
 
 ## Reproduce
+
+To try one clip with your own image, follow the [five-second product video recipe](https://docs.magichour.ai/get-started/starter-recipes#product-photo-%E2%86%92-five-second-video). To rerun the benchmark, use the steps below.
 
 Use a paid Magic Hour account if you need commercial-use rights for newly generated outputs. Set an API key in the environment and run:
 
