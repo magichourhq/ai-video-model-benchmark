@@ -37,6 +37,8 @@ To try one clip with your own image, follow the [five-second product video recip
 
 Use a paid Magic Hour account if you need commercial-use rights for newly generated outputs. A fresh run submits 4 image jobs and 60 video jobs. Review [models and credit costs](https://docs.magichour.ai/api-reference/models) before starting the full run.
 
+The current [Image-to-Video API](https://docs.magichour.ai/api-reference/video-projects/image-to-video) maps `sora-2` to `minimax-h3`, which affects 12 requests in the frozen benchmark configuration. The runner labels each row with the requested model ID. Use the retained clips and result files for the original model comparison.
+
 Set `MAGIC_HOUR_API_KEY` through your private environment using the [authentication guide](https://docs.magichour.ai/get-started/authentication). From the repository root, run the following command.
 
 ```bash
