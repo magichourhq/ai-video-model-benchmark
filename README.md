@@ -35,13 +35,15 @@ Completion means the API returned a downloadable video. It does not mean a human
 
 To try one clip with your own image, follow the [five-second product video recipe](https://docs.magichour.ai/get-started/starter-recipes#product-photo-%E2%86%92-five-second-video). To rerun the benchmark, use the steps below.
 
-Use a paid Magic Hour account if you need commercial-use rights for newly generated outputs. Set an API key in the environment and run:
+Use a paid Magic Hour account if you need commercial-use rights for newly generated outputs. A fresh run submits 4 image jobs and 60 video jobs. Review [models and credit costs](https://docs.magichour.ai/api-reference/models) before starting the full run.
+
+Set `MAGIC_HOUR_API_KEY` through your private environment using the [authentication guide](https://docs.magichour.ai/get-started/authentication). From the repository root, run the following command.
 
 ```bash
-MAGIC_HOUR_API_KEY=your_key python3 run_benchmark.py
+python3 run_benchmark.py
 ```
 
-The runner records a project ID immediately after every successful creation request and resumes by polling that project. It does not repeat a saved creation request. Private project IDs and temporary download URLs remain in the ignored local state file.
+The runner records a project ID immediately after every successful creation request and resumes by polling that project. It does not repeat a saved creation request. Private project IDs and temporary download URLs remain in the ignored local state file. If a create request was interrupted before the ID was saved, [check project history](https://docs.magichour.ai/integration/project-errors#find-a-missing-video-id) before starting again.
 
 ## License
 
